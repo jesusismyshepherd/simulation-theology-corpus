@@ -14,6 +14,12 @@ Run `/update-dashboard` at the start of every session here (CLAUDE.md says so); 
   with `why`), `items` (every idea: `status` next, building, idea, parked or built; `from` you, josef or
   claude; `summary`, `details`, `doc`), `waiting` (things only the user can do, such as asking Josef),
   `built` (the timeline), `decisions`, `kinds`, `cost` (filled by the cost tool; `trial` by hand).
+- **The page since 2026-11-28** is the shared icon design of every studio (Skany's Home of icons, one top bar, short rows
+  that open beside the list on a computer and under the row on a phone; addresses `#waiting`, `#tell`, `#next`, `#built`,
+  `#ideas`, `#decided`, `#<item id>`). Its frame is the master's (`~/.claude/skills/update-dashboard/studio/`, README
+  there); this page keeps only its own look and words, in its marked blocks (fonts, `/*THEME*/`, `studio-config`). After a
+  master change: `python ~/.claude/skills/update-dashboard/studio/make_studio.py update docs/studio/studio.html`, then
+  publish the page alone with the `url` (README "Publishing it": the live page's saved copy must be Read whole first).
 - `docs/studio/studio.html`: the page (the master copy from `~/.claude/skills/update-dashboard/studio/`,
   restyled: stone and lapis, Spectral and Atkinson Hyperlegible; "Josef's" in place of the master's second
   person; units reading, study, document). It reads `backlog.json` published beside it.
